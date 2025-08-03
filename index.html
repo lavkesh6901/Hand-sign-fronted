@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hand Gesture Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Hand Gesture Detector</h1>
+
+  <!-- Webcam stream -->
+  <video id="video" autoplay muted playsinline style="display:none;"></video>
+
+  <!-- Canvas to show hand landmarks -->
+  <canvas id="output" width="640" height="480"></canvas>
+
+  <!-- Prediction output -->
+  <p id="prediction">Waiting for prediction...</p>
+
+  <!-- MediaPipe & JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+  <script src="script.js"></script>
+</body>
+</html>
